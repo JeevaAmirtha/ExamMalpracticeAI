@@ -1,0 +1,5 @@
+venv/
+violations/
+logs.txt
+__pycache__/
+*.pyc

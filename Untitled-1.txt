@@ -1,0 +1,5 @@
+name=input("Enter your name:)
+C_name=input("Enter your Course name:)
+D_name=input("Enter your Department:)
+C_name=input("Enter your college name:)
+Year=int(input("Enter your year:))
